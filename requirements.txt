@@ -1,0 +1,2 @@
+gymnasium>=0.29,<2
+minigrid>=2.3,<4
